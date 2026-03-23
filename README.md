@@ -1,5 +1,7 @@
 🧠 Memory Card Game (React)
+
 📌 Project Overview
+
 
 This is a simple Memory Card Game built using React. The game tests a user's memory by allowing them to flip cards and find matching pairs.
 
@@ -25,9 +27,9 @@ src/
 
 
 🎮 How the Game Works
-User clicks on a card
-Card flips and reveals content
-User selects another card
+ User clicks on a card
+ Card flips and reveals content
+ User selects another card
 If both match → they stay open
 If not → they flip back
 Game continues until all pairs are matched
